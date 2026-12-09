@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "alexey.night-city-neon",
+  "name": "Night City Neon Addons",
+  "version": "1.0.0",
+  "author": "alexey",
+  "license": "MIT",
+  "description": "Audio-reactive wallpaper glow and a five-bar audio spectrum for the bar",
+  "kinds": ["service", "bar-widget"],
+  "entryPoints": {
+    "service": "Service.qml",
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Spectrum",
+    "description": "Five audio spectrum bars next to the playing track",
+    "category": "Media",
+    "allowMultiple": false,
+    "defaultSection": "centerEnd"
+  }
+}
